@@ -1,6 +1,6 @@
 ﻿# Dol-GUI
 
-**DoL（Degrees of Lewdity）场景 GUI 化 mod**——把场景文本变成整张 AI 场景图 + 图上热点，点击热点弹出迷你动作面板，触发原版动作。
+**DoL（Degrees of Lewdity）场景 GUI 化 mod**。
 
 ## 下载
 
